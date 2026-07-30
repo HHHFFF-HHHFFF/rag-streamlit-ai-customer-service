@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Application runtime data
+chroma_db/
+chat_history/
+md5.txt
+
+# IDE and logs
+.idea/
+.vscode/
+*.log
